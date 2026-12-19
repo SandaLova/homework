@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nike Air Mag</title>
+    <link href="css/index.css" rel="stylesheet" />
+    <link rel="icon" type="image/svg+xml" href="icons/favicon.svg" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__container">
+        <a class="logo header__logo" href="index.html">
+          <img
+            class="logo__image"
+            src="icons/logo.svg"
+            alt="Nike"
+            width="50"
+            height="18"
+          />
+        </a>
+        <nav class="header__nav" aria-label="Главное меню" id="header-menu">
+          <ul class="header__list">
+            <li class="header__item">
+              <a class="header__link" href="#about">Air Mag</a>
+            </li>
+            <li class="header__item">
+              <a class="header__link" href="#sizes">Размеры</a>
+            </li>
+            <li class="header__item">
+              <a class="header__link" href="#features">Характеристики</a>
+            </li>
+            <li class="header__item">
+              <a class="header__link" href="#models">Другие ТОП модели</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="header__controls">
+          <a class="header__order" href="#sizes">Сделать заказ</a>
+          <div class="header__actions">
+            <button
+              class="header__search"
+              type="button"
+              aria-label="Открыть поиск"
+            >
+              <svg
+                class="header__search-icon"
+                width="24"
+                height="24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <use href="icons/sprite.svg#search"></use>
+              </svg>
+            </button>
+            <button
+              class="header__cart"
+              type="button"
+              aria-label="Открыть корзину"
+            >
+              <svg
+                class="header__cart-icon"
+                width="24"
+                height="24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <use href="icons/sprite.svg#cart"></use>
+              </svg>
+            </button>
+            <button
+              class="header__burger burger"
+              type="button"
+              aria-label="Открыть меню"
+              aria-expanded="false"
+              aria-controls="header-menu"
+            >
+              <svg
+                class="burger__icon"
+                width="24"
+                height="24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <use
+                  class="burger__icon-menu"
+                  href="icons/sprite.svg#menu-burger"
+                ></use>
+                <use
+                  class="burger__icon-cross"
+                  href="icons/sprite.svg#menu-cross"
+                ></use>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <script src="js/index.js"></script>
+  </body>
+</html>

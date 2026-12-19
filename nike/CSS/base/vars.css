@@ -1,0 +1,9 @@
+:root {
+  --bg-color: #2a2a29;
+  --text-color: #fff;
+  --accent-color: #ffea00;
+  --layer-header: 100;
+  --layer-menu: 1;
+  --layer-burger: 2;
+  --shadow-color: #181817;
+}

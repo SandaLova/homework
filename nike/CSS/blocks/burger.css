@@ -1,0 +1,28 @@
+.burger {
+  display: none;
+}
+
+.burger__icon-cross {
+  display: none;
+}
+
+.burger--open .burger__icon-menu {
+  display: none;
+}
+
+.burger--open .burger__icon-cross {
+  display: block;
+}
+
+/* Адаптив */
+@media (max-width: 800px) {
+  .burger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    position: relative;
+    z-index: var(--layer-burger);
+  }
+}
